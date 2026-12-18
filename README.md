@@ -2,7 +2,7 @@
 
 [![Public service checks](https://github.com/Pushary/pushary-status/actions/workflows/status.yml/badge.svg)](https://github.com/Pushary/pushary-status/actions/workflows/status.yml)
 
-Open the [latest check and its timestamp](https://github.com/Pushary/pushary-status/actions/workflows/status.yml) to see what responded from outside Pushary. The badge shows the last completed result. The workflow asks for a check every 15 minutes, but GitHub delays and skips scheduled runs, so in practice checks run a few times a day, hours apart. Read the time of the latest run before relying on it: the badge does not say how old it is.
+Open the [latest check and its timestamp](https://github.com/Pushary/pushary-status/actions/workflows/status.yml) to see what responded from outside Pushary. The badge shows the last completed result. The workflow asks for a check every 15 minutes, but GitHub delays and skips scheduled runs, so in practice checks run once to a few times a day, sometimes nearly a day apart. Read the time of the latest run before relying on it: the badge does not say how old it is. If the latest run is more than a day old, treat the current status as unknown.
 
 | Component | What the check measures |
 | --- | --- |
